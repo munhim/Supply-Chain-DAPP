@@ -1,0 +1,27 @@
+{
+  "name": "supply-chain-dapp",
+  "version": "1.0.0",
+  "description": "Supply Chain Management DApp on Polygon",
+  "main": "index.js",
+  "scripts": {
+    "clean": "hardhat clean",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network amoy",
+    "node": "hardhat node",
+    "frontend": "cd frontend && npm start",
+    "copy-abi": "node scripts/copy-abi.js"
+  },
+  "keywords": ["blockchain", "supply-chain", "polygon", "hardhat"],
+  "author": "Munhim",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
+

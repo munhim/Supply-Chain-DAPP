@@ -272,14 +272,3 @@ The project is configured for deployment on Polygon Amoy testnet. Ensure:
 - Check if contract address is still valid
 - Try switching networks and reconnecting
 
-## License
-
-MIT
-
-## Author
-
-Munhim
-
-## Support
-
-For issues or questions, please refer to the contract code and frontend components for detailed implementation logic.
